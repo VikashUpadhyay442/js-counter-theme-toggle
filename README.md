@@ -1,7 +1,7 @@
 # JavaScript Counter & Theme Toggle
 
-Live Demo: https://vikashupadhyay442.github.io/js-counter-theme-toggle/  
-Source Code: https://github.com/VikashUpadhyay442/js-counter-theme-toggle
+[Live Demo](https://vikashupadhyay442.github.io/js-counter-theme-toggle/)  
+[Source Code](https://github.com/VikashUpadhyay442/js-counter-theme-toggle)
 
 ![Demo](./assets/demo.gif)
 
@@ -47,4 +47,4 @@ This project reinforces front-end fundamentals for scalable development:
 ## Author
 
 Vikash Upadhyay  
-GitHub: https://github.com/VikashUpadhyay442
+[GitHub](https://github.com/VikashUpadhyay442)
